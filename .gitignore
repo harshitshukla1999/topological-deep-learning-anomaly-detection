@@ -1,0 +1,53 @@
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (public, download from OmniAnomaly)
+data/smd/
+
+# Model weights and arrays
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.npz
+*.zip
+
+# Results: keep only the final step 22 outputs
+results/*
+!results/step22/
+
+# Logs
+logs/
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and temp files
+.env
+.env.*
+!.env.example
+*.tmp
+*.bak
+*.swp
+*.orig
