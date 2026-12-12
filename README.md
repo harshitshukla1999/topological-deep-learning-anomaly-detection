@@ -175,9 +175,9 @@ In VS Code, pick the `.venv` interpreter (Ctrl+Shift+P > "Python: Select Interpr
   L1_up = B2 B2^T (edges sharing a triangle, the higher-order part), L1 = L1_down + L1_up.
 - Verified against hand-worked matrices and theory: B1 B2 = 0; zero eigenvalues of L0 = connected
   parts (b0); zero eigenvalues of L1 = unfilled loops (b1); N - E + T = b0 - b1 + b2.
-- machine-1-1, option A: b0 = 1, b1 = 7, b2 = 91. The large b2 comes from groups of four
-  mutually joined sensors whose four triangles enclose an empty tetrahedron, because the complex
-  stops at triangles. This does not affect L1, which uses only B1 and B2.
+- - machine-1-1, option A: b0 = 1, b1 = 4, b2 = 11. The nonzero b2 comes from groups of four
+  mutually joined sensors whose four triangles enclose an empty tetrahedron, because the
+  complex stops at triangles. This does not affect L1, which uses only B1 and B2.
 - Option B splits machines 1-1, 1-2 and 2-1 into 4 to 7 parts (isolated sensors count as parts).
 - `scaled()` divides a Laplacian by its largest eigenvalue for numerically stable layers in Branch B.
 
