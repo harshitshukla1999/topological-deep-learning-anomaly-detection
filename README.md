@@ -1,5 +1,9 @@
 # Topological Deep Learning for Anomaly Detection in Complex Networks
 
+**Live results dashboard:** https://topological-deep-learning-anomaly-detection-hs.streamlit.app/
+
+To run it locally: `streamlit run tdl_dashboard/app.py`
+
 Harshit Shukla, M.Sc. Mathematics & Data Science, HBTU Kanpur.
 
 Objective: a higher-order topology-aware and behaviour-sensitive framework for unsupervised
